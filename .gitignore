@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments (never commit these)
+.venv/
+venv/
+env/
+
+# Node — not used by this project, but ignore just in case
+node_modules/
+
+# Local data / generated files
+*.xlsx
+*.pdf
+!sample_output.xlsx          # keep the sample if you want it in the repo
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Streamlit local secrets (keep config.toml, ignore secrets)
+.streamlit/secrets.toml
+
+# Auto detect text files and perform LF normalization
+* text=auto
